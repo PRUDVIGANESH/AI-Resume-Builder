@@ -38,6 +38,13 @@ export function AppNav() {
                         >
                             Proof
                         </Link>
+                        <Link
+                            href="/jobs"
+                            className={`px-4 py-2 text-sm font-medium rounded-md transition-colors ${isActive('/jobs') ? 'bg-secondary text-calm' : 'text-muted-calm hover:text-calm'
+                                }`}
+                        >
+                            Jobs
+                        </Link>
                     </div>
                 </div>
 

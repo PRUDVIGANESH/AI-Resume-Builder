@@ -6,28 +6,28 @@
 
 @layer base {
   :root {
-    /* Placement Readiness Platform - Indigo/Purple Theme */
-    --background: 0 0% 98.8%;
-    --foreground: 240 10% 15%;
+    /* KodNest Premium - Deep Red Theme */
+    --background: 0 0% 97%; /* #F7F6F3 equivalent approx */
+    --foreground: 0 0% 7%; /* #111111 */
     --card: 0 0% 100%;
-    --card-foreground: 240 10% 15%;
+    --card-foreground: 0 0% 7%;
     --popover: 0 0% 100%;
-    --popover-foreground: 240 10% 15%;
+    --popover-foreground: 0 0% 7%;
     
-    /* Primary brand - indigo/purple */
-    --primary: 245 58% 51%;
+    /* Primary brand - Deep Red */
+    --primary: 0 100% 27%; /* #8B0000 */
     --primary-foreground: 0 0% 100%;
     
     /* Secondary - light gray */
-    --secondary: 210 40% 96%;
-    --secondary-foreground: 240 10% 15%;
+    --secondary: 0 0% 96%;
+    --secondary-foreground: 0 0% 7%;
     
     /* Muted - neutral gray */
-    --muted: 220 13% 91%;
-    --muted-foreground: 220 9% 46%;
+    --muted: 0 0% 91%;
+    --muted-foreground: 0 0% 46%;
     
-    /* Accent - indigo (same as primary) */
-    --accent: 245 58% 51%;
+    /* Accent - Deep Red */
+    --accent: 0 100% 27%;
     --accent-foreground: 0 0% 100%;
     
     /* Status colors */
@@ -36,9 +36,9 @@
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
     
-    --border: 220 13% 91%;
-    --input: 210 40% 96%;
-    --ring: 245 58% 51%;
+    --border: 0 0% 88%; /* #E0E0E0 */
+    --input: 0 0% 96%;
+    --ring: 0 100% 27%;
     
     --radius: 0.5rem;
   }
